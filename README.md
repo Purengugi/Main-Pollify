@@ -38,7 +38,7 @@ Currently, two official plugins are available:
 
 # Getting Started
 1. Clone this repository to your local machine:
-   `git clone https://github.com/NanaAba08/Pollify.git`
+   `git clone https://github.com/Purengugi/Main-Pollify.git`
 
 2. Frontend Setup:
    - Navigate to the frontend directory.
@@ -56,9 +56,3 @@ Contributions are welcome! Please follow these guidelines when contributing:
 3. Make your changes and commit them.
 4. Push your changes to your fork.
 5. Submit a pull request.
-  
-# Authors
-- Faith Akadi
-- Rebecca Frepong-Mensah
-- Elizabeth Williams
-- Christiana Anim-Boateng
